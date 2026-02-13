@@ -32,27 +32,27 @@ function LoginPage() {
     <div className="flex justify-center items-center ">
       <form
         onSubmit={hdlSubmit}
-        className="flex justify-center flex-col border border-amber-500 p-16 rounded-2xl "
+        className="flex justify-center flex-col border bg-amber-500 border-amber-500 p-16 rounded-2xl m-10"
       >
-        <label htmlFor="">Email</label>
-
+        <label className="font-bold">Email</label>
         <input
           type="text"
           name="username"
-          className="border border-amber-600 "
+          className="border bg-white border-amber-600 rounded-2xl w-60 p-1.5 "
           onChange={hdlChange}
           placeholder="email"
         />
-
-        <label htmlFor="">Password</label>
+        <br />
+        <label className="font-bold">Password</label>
         <input
           type="text"
           name="password"
-          className="border border-amber-600"
+          className="border bg-white border-amber-600 rounded-2xl w-60 p-1.5"
           onChange={hdlChange}
           placeholder="password"
         />
-        <button className="border border-amber-200 m-4 rounded-2xl">
+        <br />
+        <button className="border bg-amber-300 border-amber-200 m-4 rounded-2xl p-1.5">
           LOG IN
         </button>
       </form>
